@@ -6,7 +6,8 @@
 
 One line (52 characters): a dying laptop's last confession — its fan
 was never cooling it, it was screaming for help. Entered in make.fun's
-"The Funniest One-Line Thing Your Laptop Said Before Dying" bounty.
+[The Funniest One-Line Thing Your Laptop Said Before Dying](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
+bounty.
 `main.py` (standard library only) writes the line to
 `/output/entry.txt`.
 
